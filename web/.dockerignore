@@ -1,0 +1,12 @@
+node_modules/
+.next/
+out/
+.env
+.env.local
+.env.*.local
+*.log
+tsconfig.tsbuildinfo
+.git/
+.gitignore
+README.md
+AGENTS.md
